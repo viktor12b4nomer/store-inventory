@@ -2,6 +2,7 @@
 
 var inventory = new Inventory();
 
+// начални данни
 
 while (true)
 {
