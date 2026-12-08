@@ -69,6 +69,13 @@ while (true)
             Console.WriteLine(p);
         }
     }
+    else if (choice == "6")
+    {
+        foreach (var p in Sorter.SortByPrice(inventory.GetAll()))
+        {
+            Console.WriteLine(p);
+        }
+    }
     else if (choice == "7")
     {
         Console.Write("Категория: ");
