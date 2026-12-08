@@ -2,8 +2,10 @@
 
 var inventory = new Inventory();
 
-// начални данни
-
+inventory.Add(new Product { Name = "Вода", Category = "Напитки", Price = 0.90m, Quantity = 48 });
+inventory.Add(new Product { Name = "Сок", Category = "Напитки", Price = 3.20m, Quantity = 3 });
+inventory.Add(new Product { Name = "Кафе", Category = "Напитки", Price = 9.80m, Quantity = 6 });
+inventory.Add(new Product { Name = "Чай", Category = "Напитки", Price = 4.50m, Quantity = 2 });
 while (true)
 {
     Console.WriteLine("\n=== Склад ===");
