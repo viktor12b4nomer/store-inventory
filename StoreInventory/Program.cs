@@ -2,7 +2,11 @@
 
 var inventory = new Inventory();
 
-// начални данни
+
+inventory.Add(new Product { Name = "Хляб", Category = "Храни", Price = 1.80m, Quantity = 20 });
+inventory.Add(new Product { Name = "Мляко", Category = "Храни", Price = 2.40m, Quantity = 12 });
+inventory.Add(new Product { Name = "Сирене", Category = "Храни", Price = 12.50m, Quantity = 4 });
+inventory.Add(new Product { Name = "Яйца", Category = "Храни", Price = 0.45m, Quantity = 30 });
 
 while (true)
 {
