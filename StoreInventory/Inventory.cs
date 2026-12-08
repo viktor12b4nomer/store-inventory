@@ -15,7 +15,7 @@ public class Inventory
     {
         foreach (var p in products)
         {
-            if (p.Name == name)
+            if (p.Name.Equals(name, StringComparison.OrdinalIgnoreCase))
                 return p;
         }
         return null;
